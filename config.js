@@ -1,0 +1,1 @@
+window.CFG={url:"https://ujvjytqxibalmwujcdfw.supabase.co",key:"sb_publishable_5nZq55Q_Mye5mirBX-L_xA_5d3KkEyb"};
